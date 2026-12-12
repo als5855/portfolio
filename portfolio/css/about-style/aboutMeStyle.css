@@ -1,0 +1,51 @@
+#aboutCotainer {
+  width: 100%;
+  max-width: 1900px;
+  margin: 0px auto;
+  margin-top: 400px;
+  padding: 50px 0px;
+  display: flex;
+  justify-content: space-between;
+}
+.aboutNavSide {
+  padding: 20px;
+  width: 500px;
+}
+#aboutTitle {
+  font-size: 20px;
+  margin-bottom: 80px;
+  margin-left: 110px;
+  font-weight: 900;
+}
+#aboutNav {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  height: 130px;
+  margin: 0px auto;
+  width: 200px;
+}
+.aboutNavItem {
+  background-color: transparent;
+  border: none;
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+  width: 200px;
+  text-align: left;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #728af400;
+}
+.aboutNavItem:hover {
+  color: #728AF4;
+  border-bottom: 1px solid #728AF4;
+  transition: all 0.9s;
+}
+#aboutContent {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  margin-top: 250px;
+  margin-right: 100px;
+}

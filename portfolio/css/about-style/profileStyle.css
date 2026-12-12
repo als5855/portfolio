@@ -1,0 +1,138 @@
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Presentation';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2404@1.0/Freesentation-1Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+.profileContainer {
+  width: 70%;
+  transform: translateX(-10px);
+  transition: all 1s;
+  font-family: 'Pretendard';
+}
+.profileCotent {
+  width: 700px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#titleLineDiv {
+  display: flex;
+  align-items: center;
+  margin-bottom: 70px;
+}
+#profileTitle {
+  font-size: 20px;
+  font-weight: 800;
+  margin-right: 10px;
+  font-family: 'Presentation';
+}
+#profileLine {
+  width: 100%;
+  height: 1px;
+  border: 1.5px solid #fff;
+}
+.profileImgDiv {
+  height: 245px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.profileImg {
+  width: 150px;
+}
+#linkBtnContainer{
+  display: flex;
+  justify-content: space-between;
+}
+.linkBtn {
+  width: 70px;
+  height: 45px;
+  border-radius: 8px;
+  border: none;
+  background-color: #b4b3b3;
+  color: #fff;
+  font-size: 12px;
+}
+.linkBtn:hover, .resumeBtn:hover {
+  background-color: #728AF4;
+  transition: ease-in-out 0.7s;
+  cursor: pointer;
+}
+#profileContentContainer {
+  width: 70%;
+  height: 370px;
+  margin-left: 80px;
+}
+.nameDiv {
+  width: 55%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+.nameSpanEg {
+  font-size: 30px;
+  font-weight: 930;
+  font-family: 'Presentation';
+}
+.nameSpanKo {
+  font-size: 13px;
+}
+.educationDiv {
+  margin-left: 30px;
+  margin-bottom: 30px;
+}
+.educationDiv p:first-of-type {
+  font-family: 'Presentation';
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.educationDiv p:nth-last-of-type(1) {
+  font-size: 13px;
+  line-height: 20px;
+}
+.educationDiv p:nth-last-of-type(2) {
+  font-size: 13px;
+}
+#personalInfoUl {
+  margin-left: 30px;
+  list-style: none;
+  font-size: 14px;
+  margin-bottom: 50px;
+}
+.personalInfoLi {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+.personalInfoSpan {
+  color: #728AF4;
+  font-family: 'Presentation';
+  font-weight: 900;
+}
+#resumeBtnDiv {
+  width: 90%;
+}
+.resumeBtn {
+  width: 49%;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  background-color: #b4b3b3;
+  margin: 0px auto;
+}
+

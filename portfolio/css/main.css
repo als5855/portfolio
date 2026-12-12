@@ -1,0 +1,11 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+#backgroud {
+  width: 100%;
+  position: absolute;
+  background-color: #DADAE5;
+  z-index: -2;
+}
