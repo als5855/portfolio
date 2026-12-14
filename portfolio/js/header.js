@@ -12,7 +12,6 @@ export async function initHeader() {
 
     burgerMenu.classList.remove("active");
 
-    // 햄버거 버튼 클릭
     burger.addEventListener("click", (e) => {
         e.preventDefault();
 

@@ -2,7 +2,6 @@ import { loadComponent } from "./components.js";
 import { initAboutMe } from "./aboutme.js";
 import { initStudy } from "./study.js";
 import { initHeader } from "./header.js";
-import { linkButton } from "./profile.js";
 
 async function initApp() {
 

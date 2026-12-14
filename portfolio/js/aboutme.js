@@ -1,6 +1,8 @@
 
 import { loadComponent } from "./components.js";
 import { linkButton } from "./profile.js";
+import { initQualification } from "./qualification.js";
+import { gradation } from "./skill.js";
 
 export async function initAboutMe() {
 
@@ -17,8 +19,16 @@ export async function initAboutMe() {
 
         await loadComponent("#aboutContent", path);
 
+        if (page === "qualifications") {
+            initQualification();
+        }
+
         if (page === "profile") {
             linkButton();
+        }
+
+        if (page === "skill") {
+            gradation();
         }
     }
 

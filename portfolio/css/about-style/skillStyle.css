@@ -1,0 +1,80 @@
+#skillContainer {
+  width: 90%;
+  /* min-width: 1200px; */
+  margin: 0px auto;
+}
+
+.skillTitleDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.skillTitle {
+  margin-right: 10px;
+  font-family: 'Presentation';
+  font-weight: 700;
+}
+
+.skillTitleLine,
+.skillBoxLine {
+  height: 1.8px;
+  width: 100%;
+  background-color: #fff;
+}
+
+.skillContent {
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: flex-start;
+  box-sizing: border-box;
+  width: 90%;
+  margin: 20px auto;
+  gap: 90px;
+}
+
+.skillBox {
+  max-width: 350px;
+  width: 100%;
+  overflow: visible;
+  background-color: #fff;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 30px;
+  box-sizing: border-box;
+}
+
+.skillBoxLine {
+  background-color: #000000;
+  margin: 20px auto;
+}
+
+.skilItemListBox {
+  width: 100%;
+}
+
+.skillItemBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.skillName {
+  width: 100px;
+  margin-right: 10px;
+}
+
+.skillGrapBox {
+  width: 100%;
+  max-width: 190px;
+  height: 15px;
+  border: 1px solid #000000;
+  border-radius: 10px;
+  --skill-percent: 0%;
+  background: linear-gradient(90deg, 
+  #728AF4 var(--skill-percent), 
+  #ffffff var(--skill-percent));
+}

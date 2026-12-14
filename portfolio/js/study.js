@@ -1,27 +1,51 @@
 import { loadComponent } from "./components.js";
 
-export function initStudy() {
-  
-  const navItems = document.querySelectorAll(".studyNavItem"); 
+function linkButton() {
+  const buttons = document.querySelectorAll(".studyLinkBtn");
 
-  navItems.forEach(item => {
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const url = button.dataset.url;
 
-    item.addEventListener("click",async () => {
+      if (url) {
+        window.open(url, "_blank");
+      }
+    });
+  });
+}
 
-      const page = item.dataset.page;
+export async function initStudy() {
+  const navItems = document.querySelectorAll(".studyNavItem");
 
-      const path = `./components/study/${page === "frontend" ? "Frontend" : page === "backend" ? "Backend" : "DataBase" }.html`;
+  async function changePage(page) {
+    const path = `./components/study/${
+      page === "frontend"
+        ? "Frontend"
+        : page === "backend"
+          ? "Backend"
+          : "DataBase"
+    }.html`;
 
-      await loadComponent("#studyContent", path);
+    await loadComponent("#studyContent", path);
 
-      navItems.forEach(nav => {
-        nav.classList.remove("active")
-      });
+    linkButton();
 
-      item.classList.add("active");
+    navItems.forEach((nav) => {
+      nav.classList.remove("active");
+    });
+
+    const activeItem = document.querySelector(
+      `.studyNavItem[data-page="${page}"]`,
+    );
+
+    activeItem?.classList.add("active");
+  }
+
+  navItems.forEach((item) => {
+    item.addEventListener("click", async () => {
+      changePage(item.dataset.page);
     });
   });
 
-  loadComponent("#studyContent", "./components/study/Frontend.html");
-
+  await changePage("frontend");
 }
