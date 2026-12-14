@@ -1,0 +1,12 @@
+.footerContainer {
+  width: 100%;
+  height: 150px;
+  text-align: center;
+  color: #cccccc;
+  font-size: 17px;
+  font-family: 'Presentation';
+  background-color: #333;
+  padding: 50px;
+  box-sizing: border-box;
+  line-height: 25px;
+}

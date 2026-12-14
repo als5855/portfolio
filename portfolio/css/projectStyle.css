@@ -2,24 +2,97 @@
   margin: 80vh auto; 
   width: 100%;
 }
+
+.projectContainerBox {
+  width: 100%;
+  max-width: 1800px;
+  padding: 0p 50px;
+  box-sizing: border-box;
+  margin: 0px auto;
+}
+
+.projectImgBox {
+  width: 100%;
+  max-width: 220px;
+  height: 150px;
+  border: 1px solid #333;
+}
+
 .projectTitle {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.projectContentTitleBox {
+  margin-bottom: 20px;
+}
+
+.projectContentTitle {
 
 }
+
 .projectList {
-
+  margin: 100px 100px;
 }
+
 .projectBox {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 600px;
+}
+
+.projectImgBox {
 
 }
+
 .projectImg {
 
 }
+
 .projectBtnBox {
 
 }
+
 .projectContentBox {
-
+  width: 50%;
+  height: 150px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
-.projectContentTitleBox {
 
+.projectContent {
+  font-size: 12px;
+  height: 80px;
+  padding: 5px;
+  box-sizing: border-box;
+  font-family: 'Pretendard';
+}
+
+.projectBtnBox {
+  margin: 0px auto;
+  display: flex;
+  gap: 10px;
+}
+
+.projectBtn {
+  width: 80px;
+  font-size: 12px;
+  border: none;
+  border-radius: 3px;
+  background-color: #333;
+  color: #fff;
+  padding: 5px;
+  height: 25px;
+  box-sizing: border-box;
+  font-family: 'Pretendard';
+  cursor: pointer;
+}
+
+.anotherProjectBox {
+  display: flex;
+  justify-content: flex-end;
 }

@@ -2,6 +2,7 @@ import { loadComponent } from "./components.js";
 import { initAboutMe } from "./aboutme.js";
 import { initStudy } from "./study.js";
 import { initHeader } from "./header.js";
+import { initProject } from "./project.js";
 
 async function initApp() {
 
@@ -38,6 +39,7 @@ async function initApp() {
     await initAboutMe();
     initStudy();
     await initHeader();
+    initProject();
 }
 
 initApp();

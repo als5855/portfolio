@@ -1,8 +1,7 @@
 #aboutCotainer {
   width: 100%;
   max-width: 1900px;
-  margin: 0px auto;
-  margin-top: 400px;
+  margin: 80vh auto;
   padding: 50px 0px;
   display: flex;
   justify-content: space-between;
