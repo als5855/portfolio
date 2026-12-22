@@ -1,6 +1,7 @@
-*{
-  margin: 0px;
-  padding: 0px;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 #studyContainer {
@@ -8,8 +9,9 @@
   justify-content: space-between;
   align-items: center;
   margin: 80vh auto;
-  width: 100%;;
+  width: 100%;
   max-width: 1900px;
+  min-width: 0;
 }
 
 .studyContainerBox {
@@ -17,21 +19,45 @@
   justify-content: space-between;
   align-items: center;
   width: 100%;
+  min-width: 0;
+  gap: clamp(20px, 4vw, 60px);
 }
 
 .studyNavDiv {
+  flex: 0 1 clamp(120px, 12vw, 200px);
   width: 100%;
   max-width: 200px;
+  min-width: 120px;
+
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-color: #fff;
+
   height: 1000px;
+
+  background: linear-gradient(
+  135deg,
+  rgba(255, 255, 255, 0.774),
+  rgba(255, 255, 255, 0.08) 45%,
+  rgba(255, 255, 255, 0.18)
+  );
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    inset 1px 1px 2px rgba(255, 255, 255, 0.7),
+    inset -1px -1px 3px rgba(255, 255, 255, 0.15),
+    0 8px 25px rgba(0, 0, 0, 0.08),
+    0 0 15px rgba(255, 255, 255, 0.12);
+
+  z-index: -1;
 }
 
 .studyContentBox {
-  width: 100%;
+  flex: 1;
+  min-width: 0;
 }
 
 .studyTitle {
@@ -45,10 +71,11 @@
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  height: 150px;
-  margin-top: 60px;
-}
 
+  width: 100%;
+  height: clamp(120px, 10vw, 150px);
+  margin-top: clamp(30px, 4vw, 60px);
+}
 
 .studyNavItem {
   background-color: transparent;
@@ -56,5 +83,11 @@
   font-family: 'Escoredream';
   font-weight: 500;
   color: #728AF4;
-  width: 100%;
+
+  width: clamp(200px, 75%, 500px);
+  min-width: 0;
+  padding: 5px clamp(4px, 0.8vw, 12px);
+
+  font-size: clamp(11px, 0.8vw, 14px);
+  cursor: pointer;
 }

@@ -2,20 +2,25 @@
   width: 100%;
   max-width: 1900px;
   margin: 80vh auto;
-  padding: 50px 0px;
-  display: flex;
-  justify-content: space-between;
+  padding: 50px clamp(20px, 3vw, 50px);
+
+  display: grid;
+  grid-template-columns: minmax(220px, 28%) minmax(0, 1fr);
+  gap: clamp(20px, 3vw, 60px);
+
+  box-sizing: border-box;
 }
 
 .aboutNavSide {
   padding: 20px;
-  width: 500px;
+  width: auto;
+  min-width: 0;
 }
 
 #aboutTitle {
   font-size: 20px;
   margin-bottom: 80px;
-  margin-left: 110px;
+  margin-left: clamp(0px, 5.7vw, 110px);
   font-weight: 900;
 }
 
@@ -24,19 +29,19 @@
   flex-direction: column;
   justify-content: space-between;
   align-items: flex-start;
+
   height: 130px;
-  margin: 0px auto;
   width: 200px;
-  margin-left: 110px;
+  margin-left: clamp(0px, 5.7vw, 110px);
 }
 
 .aboutNavItem {
+  width: 200px;
   background-color: transparent;
   border: none;
   color: white;
   font-weight: 800;
   cursor: pointer;
-  width: 200px;
   text-align: left;
   padding-bottom: 5px;
   border-bottom: 1px solid #728af400;
@@ -48,10 +53,74 @@
   transition: all 0.9s;
 }
 
+
 #aboutContent {
   display: flex;
   justify-content: flex-end;
+
   width: 100%;
+  min-width: 0;
+
   margin-top: 250px;
-  margin-right: 40px;
+  margin-right: 0;
+
+  opacity: 0;
+  transform: translateX(80px);
+
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+
+  will-change: opacity, transform;
+}
+
+#aboutContent.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+@media (max-width: 760px) {
+
+  #aboutCotainer {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    margin: 30vh auto;
+  }
+
+  .aboutNavSide {
+    width: 100%;
+  }
+
+  #aboutTitle {
+    margin-left: 0;
+    margin-bottom: 30px;
+  }
+
+  #aboutNav {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .aboutNavItem {
+    width: auto;
+  }
+
+  #aboutContent {
+    margin-top: 30px;
+  }
+
+  .profileCotent {
+    flex-wrap: wrap;
+  }
+
+  #profileContentContainer {
+    width: 100%;
+    flex-basis: 100%;
+  }
 }

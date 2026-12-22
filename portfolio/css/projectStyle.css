@@ -1,26 +1,37 @@
 .projectContainer {
-  margin: 80vh auto; 
+  margin: 80vh auto;
   width: 100%;
+  min-width: 0;
 }
 
 .projectContainerBox {
   width: 100%;
   max-width: 1800px;
-  padding: 0p 50px;
+  padding: 0 clamp(20px, 5vw, 50px);
   box-sizing: border-box;
-  margin: 0px auto;
+  margin: 0 auto;
 }
 
 .projectImgBox {
+  flex: 0 1 220px;
   width: 100%;
   max-width: 220px;
   height: 150px;
-  border: 1px solid #333;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.projectImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .projectTitle {
   font-size: 20px;
   font-weight: 700;
+  margin-left: 0;
 }
 
 .projectContentTitleBox {
@@ -28,35 +39,29 @@
 }
 
 .projectContentTitle {
-
+  margin-bottom: 20px;
 }
 
 .projectList {
-  margin: 100px 100px;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 100px 0;
 }
 
 .projectBox {
   margin-top: 50px;
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  gap: clamp(15px, 3vw, 30px);
   width: 100%;
   max-width: 600px;
-}
-
-.projectImgBox {
-
-}
-
-.projectImg {
-
-}
-
-.projectBtnBox {
-
+  min-width: 0;
 }
 
 .projectContentBox {
-  width: 50%;
+  flex: 1;
+  min-width: 0;
   height: 150px;
   max-width: 300px;
   display: flex;
@@ -67,29 +72,54 @@
 .projectContent {
   font-size: 12px;
   height: 80px;
-  padding: 5px;
   box-sizing: border-box;
   font-family: 'Pretendard';
+  overflow-wrap: break-word;
 }
 
 .projectBtnBox {
-  margin: 0px auto;
+  margin: 0 auto;
   display: flex;
-  gap: 10px;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
 }
 
 .projectBtn {
-  width: 80px;
+  flex: 0 1 90px;
+  min-width: 0;
   font-size: 12px;
   border: none;
   border-radius: 3px;
   background-color: #333;
-  color: #fff;
+  color: #3a3a3a;
   padding: 5px;
-  height: 25px;
+  height: 30px;
   box-sizing: border-box;
   font-family: 'Pretendard';
+  font-weight: 600;
   cursor: pointer;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.774),
+    rgba(255, 255, 255, 0.08) 45%,
+    rgba(255, 255, 255, 0.18)
+  );
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    inset 1px 1px 2px rgba(255, 255, 255, 0.7),
+    inset -1px -1px 3px rgba(255, 255, 255, 0.15),
+    0 8px 25px rgba(0, 0, 0, 0.08),
+    0 0 15px rgba(255, 255, 255, 0.12);
+}
+
+.projectBtn:hover {
+  transform: scale(1.05);
+  transition: all 0.5s ease-in;
 }
 
 .anotherProjectBox {
