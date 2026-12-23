@@ -1,18 +1,33 @@
-* {
-  padding: 0px;
-  margin: 0px;
+html {
+  scroll-behavior: auto;
 }
 
-html,
 body {
   width: 100%;
   overflow-x: clip;
 }
 
 #backgroud {
+  position: relative;
   width: 100%;
-  position: absolute;
   background-color: #DADAE5;
-  z-index: -2;
-  margin: 0px auto;
+}
+
+#header,
+#about,
+#study,
+#teamproject,
+#personalproject {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+#footer {
+  position: relative;
+}
+
+.sectionGap {
+  width: 100%;
+  height: 400px;
 }

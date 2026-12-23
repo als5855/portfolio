@@ -4,43 +4,45 @@
   box-sizing: border-box;
 }
 
+
 #studyContainer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin: 80vh auto;
   width: 100%;
-  max-width: 1900px;
-  min-width: 0;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-sizing: border-box;
 }
 
 .studyContainerBox {
+  width: 85%;
+  height: 100%;
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
-  width: 100%;
-  min-width: 0;
-  gap: clamp(20px, 4vw, 60px);
+
+  gap: 3vw;
 }
 
 .studyNavDiv {
-  flex: 0 1 clamp(120px, 12vw, 200px);
-  width: 100%;
-  max-width: 200px;
-  min-width: 120px;
+  flex: 0 0 200px;
+  width: 200px;
+  height: 100vh;
 
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 
-  height: 1000px;
+  z-index: 1;
 
   background: linear-gradient(
-  135deg,
-  rgba(255, 255, 255, 0.774),
-  rgba(255, 255, 255, 0.08) 45%,
-  rgba(255, 255, 255, 0.18)
+    135deg,
+    rgba(255, 255, 255, 0.774),
+    rgba(255, 255, 255, 0.08) 45%,
+    rgba(255, 255, 255, 0.18)
   );
 
   backdrop-filter: blur(18px);
@@ -51,13 +53,15 @@
     inset -1px -1px 3px rgba(255, 255, 255, 0.15),
     0 8px 25px rgba(0, 0, 0, 0.08),
     0 0 15px rgba(255, 255, 255, 0.12);
-
-  z-index: -1;
 }
 
 .studyContentBox {
   flex: 1;
   min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .studyTitle {
